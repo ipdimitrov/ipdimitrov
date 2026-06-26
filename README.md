@@ -4,8 +4,8 @@ Hi! I am a researcher working on AI Safety. Previously, I was team lead and rese
 
 Topics that are interesting to me right now:
 - Persona and trait directions in activation space, measuring and steering traits
-- How these traits form during different stages of training - pre-training, alignment fine-tuning, RL, continual learning.
-- How we can prevent a model from learning a misaligned trait.
+- How these traits form during different stages of training - pre-training, alignment fine-tuning, RL, continual learning
+- How we can prevent a model from learning a misaligned trait
 - How to monitor and intervene on persona drift once a model is deployed
 - Interpretability that generalises to modern architectures (MoE, linear attention, distilled models)
 - Model organisms as a tool for understanding how models learn behaviour
